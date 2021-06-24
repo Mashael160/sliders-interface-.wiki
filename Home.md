@@ -8,7 +8,6 @@ Type, min ,max ,value class ,id and name then tag for value that show the insert
 JavaScript
 <script> I define I variables to store sliders value then use a function that run the variable to show  the value
 And so on for the six sliders 
-
 a php code 
 Wrot  a line to connect with Database which contain connection information: the server-name ,password and database name 
 Then a line to check the connection  
